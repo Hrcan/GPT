@@ -1,0 +1,10 @@
+{
+    "base_dir": "c:\\Users\\hurca\\OneDrive\\Belgeler\\GitHub\\Hurcan_1",
+    "paths": {
+        "data": {
+            "excel": "data/excel",
+            "logs": "data/logs",
+            "db": "data/db/jcl.db"
+        }
+    }
+}

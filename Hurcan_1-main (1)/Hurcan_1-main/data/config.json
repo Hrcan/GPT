@@ -1,0 +1,11 @@
+{
+    "excel_dir": "data/excel",
+    "log_dir": "data/logs",
+    "db_path": "data/db/jcl_veritabani.db",
+    "window_size": {
+        "width": 1000,
+        "height": 800
+    },
+    "last_directory": null,
+    "date_format": "%Y-%m-%d_%H-%M-%S"
+}

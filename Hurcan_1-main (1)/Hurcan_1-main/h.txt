@@ -1,0 +1,14 @@
+ HURCAN11 002 HURCAN11 HURCAN11 000 ALL  *NONE*  YES   002 014 0001  23302/2201
+        ------------------------------ SCHEDULES ------------------------------
+                         LAST RESOLV ON 23.306 AT 12:01
+                         CALENDAR SCAL23PE
+        ID=001   ROLL=N  INDEX=+000
+        SCAL=    DOTM=2000  LEADTM=1000  SUBTM=1000  STARTM=1000
+                 MONTHLY   DAY=SUN  WEEK=-00  MONTH=ALL
+ HURCAN11 002 HURCAN11 HURCAN11 000 ALL  *NONE*  YES   002 014 0001  23302/2201
+        ---------------- REQUIREMENTS -----------------
+        JOB=HURCAN12        SCHID=000   VRSN=23290/1817   LEADTM=15
+
+ HURCAN11 002 HURCAN11 HURCAN11 000 ALL  *NONE*  YES   002 014 0001  23302/2201
+        --------------------------- SUCCESSOR JOBS ----------------------------
+           JOB=HURCAN13 SCHID=001

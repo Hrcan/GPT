@@ -1,0 +1,14 @@
+{
+    "base_dir": "C:/Users/hurca/OneDrive/Masaüstü/49",
+    "paths": {
+        "data": {
+            "excel": "data/excel",
+            "logs": "data/logs",
+            "db": "data/db/jcl.db"
+        },
+        "config": {
+            "main": "data/config.json"
+        }
+    },
+    "last_selected_dir": ""
+}
